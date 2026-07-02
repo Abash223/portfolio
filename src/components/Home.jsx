@@ -66,7 +66,7 @@ const Home = () => {
             </a>
 
             <a
-              href="https://www.linkedin.com/in/abash-naorem-469393373/"
+              href="https://www.linkedin.com/in/abash-naorem/"
               target="_blank"
               rel="noreferrer"
               className="border border-gray-600 px-5 py-3 rounded-lg hover:bg-gray-800"
